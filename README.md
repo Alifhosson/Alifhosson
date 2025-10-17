@@ -35,12 +35,14 @@ Here are some ideas to get you started:
 
 ### StarDev Ranking
 
-<a href="https://stardev.io/developers/Alifhosson"><img alt="Check out Alifhosson&apos;s profile on stardev.io" src="https://stardev.io/developers/Alifhosson/badge/languages/global.svg" /></a>
+<a>
+href="https://stardev.io/developers/Alifhosson"><img alt="Check out Alifhosson&apos;s profile on stardev.io" src="https://stardev.io/developers/Alifhosson/badge/languages/global.svg" /></a>
 
 ---
 
 ### Top Repositories
 
-<a href="https://github.com/Alifhosson/alif-media-downloader">
+<a>
+href="https://github.com/Alifhosson/alif-media-downloader">
   <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Alifhosson&repo=alif-video-downloader&theme=algolia" />
 </a>
