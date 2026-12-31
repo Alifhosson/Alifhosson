@@ -1,6 +1,6 @@
 <!-- ╔══════════════════════ HEADER ══════════════════════╗ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0ea5e9,50:7c3aed,100:00ffe7&text=ALIF%20HOSSON&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full-Stack%20%26%20Bot%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20API%20%E2%80%A2%20Automation&descSize=17&descAlignY=60&animation=fadeIn&section=header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0ea5e9,50:7c3aed,100:00ffe7&text=ALIF%20HOSSON&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full-Stack%20%26%20Bot%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20API%20%E2%80%A2%20Automation&descSize=17&descAlignY=60&animation=fadeIn&section=header&v=2" />
 </p>
 
 <p align="center">
@@ -125,7 +125,7 @@ const alif: Developer = {
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00ffe7,50:7c3aed,100:0ea5e9&section=footer&text=Let's%20build%20something%20great!&fontColor=ffffff&fontSize=20&fontAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00ffe7,50:7c3aed,100:0ea5e9&section=footer&text=Let's%20build%20something%20great!&fontColor=ffffff&fontSize=20&fontAlignY=70&v=2" />
 </p>
 
 <p align="center"><i>⭐ From <a href="https://github.com/Alifhosson">Alif Hosson</a> — websites, bots, APIs & payment systems, done right.</i></p>
