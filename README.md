@@ -16,28 +16,37 @@
   <img src="https://img.shields.io/badge/Open%20to-Freelance%20Work-00ffe7?style=flat-square" />
 </p>
 
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+</p>
+
 <!-- ╔══════════════════════ ABOUT ══════════════════════╗ -->
 <img align="right" width="180" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" />
 
 ## 🧠 About Me
 
-```ts
-const alif: Developer = {
-  name       : "Alif Hosson",
-  role       : "Full-Stack & Bot Developer",
-  location   : "Bangladesh 🇧🇩",
-  builds     : ["Websites", "Landing Pages", "Bots", "APIs", "Payment Gateways"],
-  stack      : ["Node.js", "Python", "Express", "MongoDB", "HTML/CSS/JS"],
-  runsOn     : ["Linux VPS", "PM2", "Vercel", "Replit"],
-  motto      : "If it repeats, I automate it."
-};
+> Hi, I'm **Alif** 👋 — a self-taught developer from Bangladesh 🇧🇩 who turns rough ideas into **live, working products**. I build the *whole* stack: the **website** people land on, the **bot** that serves them, the **API** behind it, and the **payment gateway** that collects. And anything boring that repeats? I write code so it never has to be done by hand again.
+
+```bash
+alif@github:~$ whoami
+➜ Alif Hosson — Full-Stack & Bot Developer
+
+alif@github:~$ cat what_i_do.txt
+➜ Websites · Landing Pages · Telegram/WhatsApp Bots
+➜ REST APIs · OTP & SMS Panels · Auto Payment Gateways
+
+alif@github:~$ cat stack.txt
+➜ Node.js · Python · Express · MongoDB · HTML · CSS · JS
+
+alif@github:~$ uptime
+➜ shipping code & keeping bots alive 24/7 on Linux VPS 🚀
 ```
 
-- 🌐 I design & build **landing pages and full websites** — fast, clean, mobile-first.
-- 🤖 I craft **Telegram / WhatsApp / Messenger bots** — OTP & SMS panels, number-selling, admin dashboards.
-- 💳 I integrate **automatic payment gateways** (crypto / USDT auto-pay, wallets, referral & withdraw flows).
-- ⚙️ I ship **REST APIs and backend systems** on **Linux VPS** with **PM2**, built to stay online 24/7.
-- 💬 Need a website, a bot, an API, or a payment system wired up? Let's talk.
+- 🌐 **Websites & landing pages** — fast, clean, mobile-first.
+- 🤖 **Any kind of bot** — Telegram / WhatsApp / Messenger, OTP & SMS panels, admin dashboards.
+- 💳 **Auto payment gateways** — crypto / USDT auto-pay, wallets, referral & withdraw flows.
+- ⚡ **REST APIs & backends** on Linux VPS with PM2 — built to never sleep.
+- 💬 Need any of the above wired up? **Let's build it.**
 
 <br clear="right"/>
 
@@ -105,6 +114,19 @@ const alif: Developer = {
 </p>
 
 <!-- ╔══════════════════════ STATS ══════════════════════╗ -->
+## 📈 Profile Insights
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alifhosson&theme=tokyonight" width="95%" />
+</p>
+<p align="center">
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=alifhosson&theme=tokyonight" />
+  <img width="42%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=alifhosson&theme=tokyonight" />
+</p>
+<p align="center">
+  <img width="60%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=alifhosson&theme=tokyonight&utcOffset=6" />
+</p>
+
 ## 📊 My GitHub Activity
 
 <p align="center">
