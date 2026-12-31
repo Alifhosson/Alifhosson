@@ -17,7 +17,7 @@
 </p>
 
 <!-- ╔══════════════════════ ABOUT ══════════════════════╗ -->
-<img align="right" width="150" src="https://cdn.jsdelivr.net/gh/Readme-Workflows/Readme-Icons@main/icons/dark_mode_developer.svg" />
+<img align="right" width="180" src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" />
 
 ## 🧠 About Me
 
@@ -60,6 +60,10 @@ const alif: Developer = {
 <!-- ╔══════════════════════ TECH STACK ══════════════════════╗ -->
 ## 🛠️ Tech Stack
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,nodejs,python,express,mongodb,html,css,react,tailwind,bootstrap,git,linux,vercel&perline=13" />
+</p>
+
 <b>Frontend / Web</b>
 <p>
   <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" />
@@ -101,26 +105,14 @@ const alif: Developer = {
 </p>
 
 <!-- ╔══════════════════════ STATS ══════════════════════╗ -->
-## 📊 GitHub Stats
+## 📊 My GitHub Activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=alifhosson&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&title_color=00ffe7&icon_color=7c3aed" />
-  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alifhosson&layout=compact&hide_border=true&theme=tokyonight&title_color=00ffe7&langs_count=8" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=alifhosson&hide_border=true&theme=tokyonight&ring=00ffe7&fire=7c3aed&currStreakLabel=00ffe7" />
+  <img src="https://streak-stats.demolab.com/?user=alifhosson&hide_border=true&theme=tokyonight&ring=00ffe7&fire=7c3aed&currStreakLabel=00ffe7" />
 </p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=alifhosson&theme=react-dark&bg_color=0d1117&color=00ffe7&line=7c3aed&point=ffffff&area=true&hide_border=true" width="95%" />
-</p>
-
-<!-- ╔══════════════════════ TROPHY ══════════════════════╗ -->
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=alifhosson&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" />
 </p>
 
 <!-- ╔══════════════════════ CONNECT ══════════════════════╗ -->
