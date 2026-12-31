@@ -1,11 +1,11 @@
 <!-- ╔══════════════════════ HEADER ══════════════════════╗ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0ea5e9,50:7c3aed,100:00ffe7&text=ALIF%20HOSSON&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full-Stack%20%26%20Bot%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20API%20%E2%80%A2%20Automation&descSize=17&descAlignY=60&animation=fadeIn&section=header&v=2" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0ea5e9,50:7c3aed,100:00ffe7&text=ALIF%20HOSSON&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Websites%20%E2%80%A2%20Bots%20%E2%80%A2%20APIs%20%E2%80%A2%20Automation&descSize=17&descAlignY=60&animation=fadeIn&section=header&v=2" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Alifhosson">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFE7&center=true&vCenter=true&width=640&lines=%F0%9F%8C%90+Website+%26+Landing+Page+Developer;%F0%9F%A4%96+Telegram+%2F+WhatsApp+Bot+Builder;%F0%9F%92%B3+Auto+Payment+Gateway+Integration;%E2%9A%99%EF%B8%8F+Node.js+%7C+Python+Backend+%26+APIs;%F0%9F%9A%80+I+turn+ideas+into+running+products!" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00FFE7&center=true&vCenter=true&width=640&lines=%F0%9F%8C%90+Website+%26+Landing+Page+Developer;%F0%9F%A4%96+Telegram+%2F+WhatsApp+Bot+Builder;%F0%9F%92%B3+Auto+Payment+Gateway+Integration;%E2%9A%99%EF%B8%8F+Node.js+%7C+Python+Backend+%7C+APIs;%F0%9F%9A%80+I+turn+ideas+into+running+products!" />
   </a>
 </p>
 
